@@ -25,7 +25,7 @@ resource "aws_kms_key" "this" {
 
 module "network" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "6.6.1"
+  version = "6.9.0"
 
   azs                                             = var.azs
   cidr                                            = var.cidr
