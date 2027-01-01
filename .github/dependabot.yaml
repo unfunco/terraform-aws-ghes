@@ -2,24 +2,31 @@ version: 2
 
 updates:
 - package-ecosystem: github-actions
+  assignees:
+  - unfunco
   commit-message:
     prefix: chore
     prefix-development: chore
   directory: "/"
   labels:
+  - automata 🤖
   - chore 🧹
-  - workflows 👷‍♀️
   pull-request-branch-name:
     separator: /
   schedule:
     day: sunday
     interval: weekly
 - package-ecosystem: terraform
+  assignees:
+  - unfunco
   commit-message:
     prefix: chore
     prefix-development: chore
-  directory: "/"
+  directories:
+  - /
+  - /examples/complete
   labels:
+  - automata 🤖
   - chore 🧹
   pull-request-branch-name:
     separator: /
